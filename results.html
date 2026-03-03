@@ -1,0 +1,37 @@
+<div class="results-grid">
+    <div id="research" class="card fade-in" hx-get="/agent/research?topic={{.Topic}}" hx-trigger="load"
+        hx-swap="innerHTML" style="animation-delay: 0.1s">
+        <div class="card-header">
+            <span class="icon">🔍</span>
+            <h3>Research Agent</h3>
+        </div>
+        <p>Research Agent is thinking... <span class="htmx-indicator" style="display:inline;">⏳</span></p>
+    </div>
+
+    <div id="structuring" class="card fade-in" hx-get="/agent/summarize?topic={{.Topic}}" hx-trigger="load"
+        hx-swap="innerHTML" style="animation-delay: 0.2s">
+        <div class="card-header">
+            <span class="icon">📝</span>
+            <h3>Structuring Agent</h3>
+        </div>
+        <p>Structuring Agent is thinking... <span class="htmx-indicator" style="display:inline;">⏳</span></p>
+    </div>
+
+    <div id="debate" class="card fade-in" hx-get="/agent/debate?topic={{.Topic}}" hx-trigger="load" hx-swap="innerHTML"
+        style="animation-delay: 0.3s">
+        <div class="card-header">
+            <span class="icon">⚖️</span>
+            <h3>Debate Agent</h3>
+        </div>
+        <p>Debate Agent is thinking... <span class="htmx-indicator" style="display:inline;">⏳</span></p>
+    </div>
+
+    <div id="validate" class="card fade-in" hx-get="/agent/validate?topic={{.Topic}}" hx-trigger="load"
+        hx-swap="innerHTML" style="animation-delay: 0.4s">
+        <div class="card-header">
+            <span class="icon">✅</span>
+            <h3>Citation Validator</h3>
+        </div>
+        <p>Citation Validator is thinking... <span class="htmx-indicator" style="display:inline;">⏳</span></p>
+    </div>
+</div>
